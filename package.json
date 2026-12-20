@@ -8,9 +8,9 @@
     "build": "npm run playground && mdbook clean && mdbook build"
   },
   "dependencies": {
-    "playground-elements": "0.21.2"
+    "playground-elements": "0.22.0"
   },
   "devDependencies": {
-    "esbuild": "^0.25.0"
+    "esbuild": "^0.28.2"
   }
 }

@@ -2,6 +2,14 @@
 .playground-html-css {
   overflow: hidden;
   background: #fff;
+  color: #1f2328;
+  color-scheme: light;
+}
+
+.playground-html-css-editors playground-file-editor {
+  height: auto;
+  max-height: 400px;
+  overflow: auto;
 }
 
 .playground-html-css-editors > * + * {
@@ -10,7 +18,7 @@
 
 .playground-html-css-header {
   padding: 0.5rem;
-  font-size: 0.9rem;
+  font-size: var(--code-font-size);
 }
 
 playground-preview.playground-html-css-preview {

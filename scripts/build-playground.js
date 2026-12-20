@@ -63,7 +63,7 @@ rm(`${theme}/playground-bundle.js`);
 // Vorlage hier eingebettet (keine eigene Datei nötig).
 write(
   `${theme}/head.hbs`,
-  `<script type="module"\n        src="{{ path_to_root }}book_theme/${hashed}">\n</script>\n`
+  `<script type="module">\n  if (document.querySelector("playground-html-css"))\n    import("./{{ path_to_root }}book_theme/${hashed}");\n</script>\n`
 );
 
 console.log(`Playground vorbereitet (${hashed}).`);

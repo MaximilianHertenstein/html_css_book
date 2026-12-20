@@ -24,21 +24,21 @@ jobs:
 
     steps:
       - name: Repository auschecken
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Node.js einrichten
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: 26
           cache: npm
 
       - name: mdBook installieren
         uses: peaceiris/actions-mdbook@v2
         with:
-          mdbook-version: latest
+          mdbook-version: "0.5.4"
 
       - name: mdbook-quiz installieren
-        run: cargo install mdbook-quiz --locked
+        run: cargo install mdbook-quiz --version 0.5.0 --locked
 
       - name: npm-Abhängigkeiten installieren
         run: npm ci
@@ -50,10 +50,10 @@ jobs:
         run: touch book/.nojekyll
 
       - name: GitHub Pages konfigurieren
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Website als Artifact hochladen
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: book/
 
@@ -68,4 +68,4 @@ jobs:
     steps:
       - name: Auf GitHub Pages deployen
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

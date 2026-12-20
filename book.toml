@@ -9,5 +9,6 @@ theme = "src/book_theme"
 additional-css = [
     "src/book_theme/playground-html-css.css"
 ]
+additional-js = ["src/book_theme/keyboard-guard.js"]
 
 [preprocessor.quiz]
