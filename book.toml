@@ -3,7 +3,6 @@ title = "html_css_book"
 authors = ["MaximilianHertenstein"]
 language = "de"
 [output.html]
-mathjax-support = true
 theme = "src/book_theme"
 
 additional-css = [
@@ -12,3 +11,4 @@ additional-css = [
 additional-js = ["src/book_theme/keyboard-guard.js"]
 
 [preprocessor.quiz]
+optional = true

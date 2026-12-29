@@ -42,6 +42,7 @@ npm install     # playground-elements + esbuild installieren
 cargo install mdbook-quiz --version 0.5.0 --locked  # Quiz-Preprocessor für mdBook installieren
 npm run serve   # Vorschauserver (http://localhost:3000)
 npm run build   # fertiges Buch in book/
+node tests/browser.mjs  # prüft Editor und Vorschau in Firefox (nach npm run build, Node ab Version 22)
 ```
 
 `serve` und `build` rufen vorher `npm run playground` auf:
