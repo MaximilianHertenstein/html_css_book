@@ -15,6 +15,13 @@ src/playground/
 # Abhängigkeiten
 node_modules/
 
+# Nebendateien von LaTeX
+markdown-skript/*.aux
+markdown-skript/*.log
+markdown-skript/*.out
+markdown-skript/*.toc
+markdown-skript/*.synctex.gz
+
 # npm-Logs
 npm-debug.log*
 
